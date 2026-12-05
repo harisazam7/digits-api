@@ -1,5 +1,7 @@
 # Digits API – from training to a Docker container
 
+![CI](https://github.com/harisazam7/digits-api/actions/workflows/ci.yml/badge.svg)
+
 A small end-to-end ML engineering project:
 **train** a scikit-learn model → **track** it with MLflow → **serve** it with FastAPI →
 **test** it with pytest → keep code clean with **ruff + pre-commit** → **ship** it with Docker.
